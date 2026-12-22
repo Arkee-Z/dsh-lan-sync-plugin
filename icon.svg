@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="DSH SSH Backup">
+  <defs>
+    <linearGradient id="ls-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071824"/>
+      <stop offset="0.55" stop-color="#0b2635"/>
+      <stop offset="1" stop-color="#0e3140"/>
+    </linearGradient>
+    <linearGradient id="ls-screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="ls-phone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="ls-arrow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- App tile -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#ls-bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="none" stroke="#1d4a5c" stroke-width="4"/>
+
+  <!-- Left device: monitor with an SSH terminal prompt (no repository/git marks) -->
+  <rect x="78" y="136" width="216" height="144" rx="26" fill="url(#ls-screen)"/>
+  <rect x="102" y="160" width="168" height="96" rx="14" fill="#062230" opacity="0.82"/>
+  <g fill="none" stroke="#5eead4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 184l22 18-22 18"/>
+    <path d="M166 220h42"/>
+  </g>
+  <rect x="162" y="280" width="46" height="34" rx="10" fill="#38bdf8" opacity="0.75"/>
+  <rect x="120" y="314" width="132" height="24" rx="12" fill="url(#ls-screen)"/>
+
+  <!-- Right device: phone (the other client) -->
+  <rect x="330" y="232" width="108" height="190" rx="28" fill="url(#ls-phone)"/>
+  <rect x="348" y="258" width="72" height="122" rx="14" fill="#082a3d" opacity="0.82"/>
+  <rect x="366" y="284" width="36" height="10" rx="5" fill="#5eead4" opacity="0.9"/>
+  <rect x="366" y="306" width="36" height="8" rx="4" fill="#7dd3fc" opacity="0.6"/>
+  <rect x="366" y="324" width="22" height="8" rx="4" fill="#7dd3fc" opacity="0.45"/>
+  <rect x="372" y="398" width="24" height="8" rx="4" fill="#062230" opacity="0.55"/>
+
+  <!-- Sync arrows: monitor -> phone (top) and phone -> monitor (bottom) -->
+  <g fill="none" stroke="url(#ls-arrow)" stroke-width="26" stroke-linecap="round">
+    <path d="M322 170h92"/>
+    <path d="M300 398H104"/>
+  </g>
+  <path d="M408 140l50 30-50 30z" fill="#38bdf8"/>
+  <path d="M104 368l-50 30 50 30z" fill="#2dd4bf"/>
+
+  <!-- LAN spark: tiny broadcast arcs above the phone -->
+  <g fill="none" stroke="#5eead4" stroke-width="9" stroke-linecap="round" opacity="0.8">
+    <path d="M410 208c8 6 14 14 17 24"/>
+    <path d="M430 196c12 9 21 22 25 37"/>
+  </g>
+</svg>

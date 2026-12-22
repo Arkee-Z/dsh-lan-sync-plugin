@@ -1,0 +1,49 @@
+{
+  "name": "@local/dsh-lan-sync",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "description": "SSH-backed LAN backup hub for DSH workspaces: conversations, session attachments, and files are pushed to an SSH server and safely pulled/merged across client hosts.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Arkee-Z/dsh-lan-sync-plugin.git"
+  },
+  "homepage": "https://github.com/Arkee-Z/dsh-lan-sync-plugin#readme",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "server",
+    "scripts"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

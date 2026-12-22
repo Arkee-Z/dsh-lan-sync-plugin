@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LAN Sync · SSH Backup",
+    "description": "Back up DSH conversations and workspace files to your own server over SSH and sync them safely between devices. Cleanup suggestions appear only after at least two clients register, and server records are removed only after explicit confirmation."
+  }
+}

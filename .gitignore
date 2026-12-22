@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.sync-conflict-*
+docs/screenshots/
+*.zip
+node_modules/
